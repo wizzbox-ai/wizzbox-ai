@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>WizzBox.AI — A Proposal for Your School</title>
+<title>WizzBox — A Proposal for Your School</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
   /* ============================================================
-     WizzBox.AI — School Pitch Deck
+     WizzBox — School Pitch Deck
      Editorial / premium. Brand palette: warm cream + navy ink,
      sky + teal accents. Self-contained, keyboard-navigable,
      print-to-PDF friendly (Cmd/Ctrl+P → Save as PDF).
@@ -419,12 +419,12 @@
       <div class="kicker" data-r style="--d:0" id="cover-kicker">A proposal for your school</div>
       <h1 class="display" data-r style="--d:1">Teach every student like they're <span class="accent">your only student.</span></h1>
       <p class="lead" data-r style="--d:2; color: rgba(246,237,226,.74);">
-        WizzBox<span style="color:var(--sky)">.AI</span> is an adaptive learning platform that diagnoses each child's
+        WizzBox is an adaptive learning platform that diagnoses each child's
         gaps and closes them with narrated, curriculum-aligned lessons — built for <span class="em">CBSE, Grades 6–12</span>.
       </p>
       <div class="rule" data-r style="--d:3; margin-top:1.8rem; max-width:60ch;"></div>
       <div class="foot" data-r style="--d:4; margin-top:1.4rem;">
-        <span id="cover-presenter" class="em">WizzBox.AI</span>
+        <span id="cover-presenter" class="em">WizzBox</span>
         <span style="opacity:.4">/</span>
         <span>dev@wizzbox.ai</span>
         <span style="opacity:.4">/</span>
@@ -507,7 +507,7 @@
   <section class="deck-slide s-ink">
     <div class="stack" style="align-items:flex-start;">
       <div class="kicker" data-r style="--d:0">Introducing</div>
-      <h2 class="wordmark" data-r style="--d:1">WizzBox<span class="dot">.AI</span></h2>
+      <h2 class="wordmark" data-r style="--d:1">WizzBox</h2>
       <p class="lead" data-r style="--d:2; color: rgba(246,237,226,.8); font-size: clamp(1.1rem,1.7vw,1.5rem); max-width: 40ch;">
         An AI tutor for every student — and an analytics team for every teacher.
       </p>
@@ -865,7 +865,7 @@
       </p>
       <div class="rule" data-r style="--d:3; margin-top:1.6rem; max-width:56ch;"></div>
       <div class="foot" data-r style="--d:4; margin-top:1.4rem; font-size:.84rem;">
-        <span class="em" style="font-size:1rem;">WizzBox<span style="color:var(--sky)">.AI</span></span>
+        <span class="em" style="font-size:1rem;">WizzBox</span>
         <span style="opacity:.4">/</span>
         <span>dev@wizzbox.ai</span>
         <span style="opacity:.4">/</span>
@@ -894,7 +894,7 @@
      EDIT THESE THREE LINES to personalise the deck per school:
      ============================================================ */
   const SCHOOL_NAME = "Your School";          // e.g. "Springdale Public School"
-  const PRESENTER   = "The WizzBox.AI Team";  // your name / team
+  const PRESENTER   = "The WizzBox Team";  // your name / team
   const DECK_DATE   = "June 2026";            // presentation date
   /* ============================================================ */
 
@@ -902,7 +902,7 @@
   document.getElementById('cover-kicker').textContent = "A proposal for " + SCHOOL_NAME;
   document.getElementById('cover-presenter').textContent = PRESENTER;
   document.getElementById('cover-date').textContent = DECK_DATE;
-  document.title = "WizzBox.AI — A Proposal for " + SCHOOL_NAME;
+  document.title = "WizzBox — A Proposal for " + SCHOOL_NAME;
 
   const slides = Array.from(document.querySelectorAll('.deck-slide'));
   const total  = slides.length;

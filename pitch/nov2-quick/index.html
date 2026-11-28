@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>WizzBox.AI: A Proposal for Your School</title>
+<title>WizzBox: A Proposal for Your School</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
   /* ============================================================
-     WizzBox.AI: School Pitch Deck
+     WizzBox: School Pitch Deck
      Editorial / premium. Brand palette: warm cream + navy ink,
      sky + teal accents. Self-contained, keyboard-navigable,
      print-to-PDF friendly (Cmd/Ctrl+P → Save as PDF).
@@ -676,7 +676,7 @@
       </div>
       <div class="rule" data-r style="--d:4; margin-top:1.5rem; max-width:64ch;"></div>
       <div class="foot" data-r style="--d:5; margin-top:1.4rem;">
-        <span id="cover-presenter" class="em">WizzBox.AI</span>
+        <span id="cover-presenter" class="em">WizzBox</span>
         <span style="opacity:.4">/</span>
         <span>dev@wizzbox.ai</span>
       </div>
@@ -706,7 +706,7 @@
       <h2 class="display sm" data-r style="--d:1">Others test. <span class="accent">WizzBox teaches.</span></h2>
       <p class="lead" data-r style="--d:2; color: rgba(246,237,226,.74);">
         Question banks, quiz apps and test series all do the same job: give questions, mark them, show a score.
-        WizzBox<span style="color:var(--sky)">.AI</span> is a one-on-one tutor for every student.
+        WizzBox is a one-on-one tutor for every student.
       </p>
     </div>
     <div class="vs" data-r style="--d:3;">
@@ -944,7 +944,7 @@
       </p>
       <div class="rule" data-r style="--d:3; margin-top:1.6rem; max-width:62ch;"></div>
       <div class="foot" data-r style="--d:4; margin-top:1.4rem; font-size:.84rem;">
-        <span class="em" style="font-size:1rem;">WizzBox<span style="color:var(--sky)">.AI</span></span>
+        <span class="em" style="font-size:1rem;">WizzBox</span>
         <span style="opacity:.4">/</span>
         <span>dev@wizzbox.ai</span>
         <span style="opacity:.4">/</span>
@@ -977,14 +977,14 @@
      EDIT THESE TWO LINES to personalise the deck per school:
      ============================================================ */
   const SCHOOL_NAME = "";          // e.g. "Springdale Public School"; leave empty for "your school"
-  const PRESENTER   = "The WizzBox.AI Team";  // your name / team
+  const PRESENTER   = "The WizzBox Team";  // your name / team
   /* ============================================================ */
 
   // Inject config (with no school name, the deck keeps its generic "your school" wording)
   document.getElementById('cover-presenter').textContent = PRESENTER;
   if (SCHOOL_NAME) {
     document.getElementById('cover-kicker').textContent = "A proposal for " + SCHOOL_NAME;
-    document.title = "WizzBox.AI: A Proposal for " + SCHOOL_NAME;
+    document.title = "WizzBox: A Proposal for " + SCHOOL_NAME;
     document.querySelectorAll('.school-name').forEach((el) => { el.textContent = SCHOOL_NAME; });
   }
   const slides = Array.from(document.querySelectorAll('.deck-slide'));
