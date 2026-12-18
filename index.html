@@ -12,7 +12,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
     <style>
       :root {
@@ -30,7 +30,6 @@
 
         --serif: "Fraunces", Georgia, "Times New Roman", serif;
         --sans:  "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-        --mono:  "Spline Sans Mono", ui-monospace, "SF Mono", Menlo, monospace;
       }
 
       * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -60,14 +59,15 @@
       .container { position: relative; z-index: 1; max-width: 1080px; margin: 0 auto; padding: 40px clamp(28px, 5.5vw, 60px) 104px; }
 
       /* ---------- header ---------- */
-      header { display: flex; align-items: center; justify-content: space-between; padding: 6px 0 8px; }
-      .wordmark { font-family: var(--serif); font-weight: 500; font-size: 28px; letter-spacing: -.03em; }
+      /* site header: the blog copies these rules exactly (blog/assets/blog.css, "site header") */
+      .site-header { display: flex; align-items: center; justify-content: space-between; padding: 6px 0 8px; }
+      .wordmark { font-family: var(--serif); font-weight: 500; font-size: 28px; letter-spacing: -.03em; color: inherit; text-decoration: none; }
       .wordmark .dot { color: var(--sky); }
 
       /* ---------- typography ---------- */
       .kicker {
-        font-family: var(--mono); font-size: clamp(.74rem, 1vw, .86rem); font-weight: 600;
-        letter-spacing: .2em; text-transform: uppercase; color: var(--teal-br);
+        font-family: var(--sans); font-size: clamp(1.07rem, 1.3vw, 1.12rem); font-weight: 600;
+        letter-spacing: .01em; color: var(--teal-br);
         display: flex; align-items: center; gap: .85rem;
       }
       .kicker::before { content: ""; width: 24px; height: 1px; background: currentColor; opacity: .7; }
@@ -102,9 +102,13 @@
       .btn.invert:hover { background: #fff; }
       .btn.invert .arr { color: var(--teal); }
       .note { color: rgba(246,237,226,.6); font-size: 14px; }
-      .hero-scope { margin-top: 1.1rem; font-family: var(--sans); font-size: .76rem; letter-spacing: .08em; color: rgba(246,237,226,.62); }
+      .hero-scope { margin-top: 1.1rem; font-family: var(--sans); font-size: .98rem; letter-spacing: .01em; color: rgba(246,237,226,.62); }
       .hero-scope b { color: var(--sky); font-weight: 600; }
-      .pill { font-family: var(--sans); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: rgba(246,237,226,.66); border: 1px solid rgba(246,237,226,.16); background: rgba(255,255,255,.05); padding: 7px 12px; border-radius: 999px; }
+      .pill { font-family: var(--sans); font-size: 14px; letter-spacing: .01em; color: rgba(246,237,226,.66); border: 1px solid rgba(246,237,226,.16); background: rgba(255,255,255,.05); padding: 7px 12px; border-radius: 999px; }
+      .hdr-links { display: flex; align-items: center; gap: 8px; }
+      .pill.link { color: var(--paper); text-decoration: none; transition: border-color .16s ease, background-color .16s ease; }
+      .pill.link:hover { border-color: rgba(246,237,226,.45); background: rgba(255,255,255,.09); }
+      .pill.link[aria-current="page"] { background: var(--paper); color: var(--ink); border-color: var(--paper); }
 
       /* ---------- hero ---------- */
       .hero { position: relative; overflow: hidden; padding: clamp(2.6rem, 6.5vh, 4.8rem) 0 0; }
@@ -126,8 +130,8 @@
       }
       .hero-viz svg { display: block; width: 100%; height: auto; max-width: 420px; margin: 0 auto; color: rgba(22,23,27,.55); }
       .viz-tag {
-        position: absolute; left: 18px; bottom: 14px; font-family: var(--sans); font-size: .58rem;
-        letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+        position: absolute; left: 18px; bottom: 14px; font-family: var(--sans); font-size: .84rem;
+        letter-spacing: .01em; color: var(--muted);
       }
       /* graph motif */
       .edge { stroke: currentColor; stroke-width: 1.6; opacity: .34; }
@@ -150,13 +154,13 @@
         min-width: 0; overflow-wrap: break-word;
       }
       .card .cn { font-family: var(--sans); font-size: .7rem; letter-spacing: .12em; color: var(--sky); display: block; margin-bottom: .7rem; }
-      .card .who { font-family: var(--sans); font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--teal-br); display: block; margin-bottom: .55rem; }
+      .card .who { font-family: var(--sans); font-size: .9rem; letter-spacing: .01em; color: var(--teal-br); display: block; margin-bottom: .55rem; }
       .card h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.08rem, 1.5vw, 1.28rem); letter-spacing: -.01em; margin-bottom: .35rem; }
       .card p { color: rgba(246,237,226,.64); font-size: clamp(.9rem, 1.1vw, .98rem); line-height: 1.5; }
       @media (min-width: 720px) { .cards.four { grid-template-columns: repeat(4, 1fr); } .cards.three { grid-template-columns: repeat(3, 1fr); } }
 
       /* ---------- concept-mastery heatmap (used in the teachers card) ---------- */
-      .legend { display: flex; gap: .7rem; font-family: var(--sans); font-size: .6rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+      .legend { display: flex; gap: .7rem; font-family: var(--sans); font-size: .87rem; letter-spacing: .01em; color: var(--muted); }
       .chip { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: .25rem; vertical-align: middle; }
 
       .heat { display: grid; grid-template-columns: 84px repeat(5, minmax(0, 1fr)); grid-template-rows: auto repeat(4, 22px); gap: 5px; position: relative; }
@@ -215,9 +219,9 @@
       /* framed mini-screen that holds each card's visual + its title */
       .screen { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
       .screen-head { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; padding: .5rem .78rem; border-bottom: 1px solid var(--line); background: rgba(15,23,42,.025); }
-      .screen-title { font-family: var(--sans); font-size: .62rem; letter-spacing: .13em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: .42rem; }
+      .screen-title { font-family: var(--sans); font-size: .9rem; letter-spacing: .01em; color: var(--muted); display: flex; align-items: center; gap: .42rem; }
       .screen-title .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--teal); flex: none; }
-      .screen-tag { font-family: var(--sans); font-size: .56rem; letter-spacing: .08em; text-transform: uppercase; color: var(--sky-deep); background: rgba(14,165,233,.1); border-radius: 100px; padding: .2rem .5rem; }
+      .screen-tag { font-family: var(--sans); font-size: .81rem; letter-spacing: .01em; color: var(--sky-deep); background: rgba(14,165,233,.1); border-radius: 100px; padding: .2rem .5rem; }
       .screen-body { padding: .9rem .95rem; }
       .screen-body .insight { margin-top: .8rem; }
 
@@ -225,7 +229,7 @@
       .chat { display: flex; flex-direction: column; gap: .42rem; width: 100%; }
       .bub { display: flex; align-items: flex-end; gap: .4rem; }
       .bub.me { flex-direction: row-reverse; }
-      .bub .who2 { font-family: var(--sans); font-size: .54rem; letter-spacing: .1em; text-transform: uppercase; flex: none; padding-bottom: .32rem; }
+      .bub .who2 { font-family: var(--sans); font-size: .8rem; letter-spacing: .01em; flex: none; padding-bottom: .32rem; }
       .bub.tut .who2 { color: var(--teal); }
       .bub.me .who2 { color: var(--sky-deep); }
       .bub .msg { font-size: .86rem; line-height: 1.32; padding: .42rem .62rem; max-width: 84%; }
@@ -236,23 +240,23 @@
       /* schools bar chart */
       .barchart { position: relative; height: 138px; padding-top: 16px; }
       .barchart .target { position: absolute; left: 0; right: 0; top: 46px; border-top: 1.5px dashed rgba(15,23,42,.3); z-index: 2; }
-      .barchart .target span { position: absolute; right: 2px; top: -.7rem; font-family: var(--sans); font-size: .56rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: var(--paper); padding: 0 4px; }
+      .barchart .target span { position: absolute; right: 2px; top: -.7rem; font-family: var(--sans); font-size: .81rem; letter-spacing: .01em; color: var(--muted); background: var(--paper); padding: 0 4px; }
       .barchart .cols { display: flex; align-items: flex-end; justify-content: space-around; gap: clamp(.5rem,2vw,1rem); height: 100%; }
       .barchart .col { flex: 1; max-width: 48px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: .32rem; }
       .barchart .bar { position: relative; width: 100%; border-radius: 5px 5px 0 0; background: var(--teal); }
       .barchart .bar.watch { background: var(--amber); }
-      .barchart .bv { position: absolute; top: -1.05rem; left: 0; right: 0; text-align: center; font-family: var(--mono); font-size: .6rem; color: var(--ink); }
+      .barchart .bv { position: absolute; top: -1.05rem; left: 0; right: 0; text-align: center; font-family: var(--sans); font-size: .69rem; color: var(--ink); }
       .barchart .bl { font-family: var(--sans); font-size: .6rem; letter-spacing: .04em; color: var(--muted); }
       .school-note { margin-top: .8rem; font-family: var(--sans); font-size: .82rem; line-height: 1.45; letter-spacing: 0; color: var(--muted); }
       .school-note b { color: var(--amber); font-weight: 600; }
 
       /* parents trend */
       .trend svg { display: block; width: 100%; max-width: 300px; margin: 0 auto; height: auto; }
-      .trend svg text { font-family: var(--mono); }
+      .trend svg text { font-family: var(--sans); }
       .trend-stat { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-top: .85rem; flex-wrap: wrap; }
       .trend-stat .big { font-family: var(--serif); font-size: 1.18rem; color: var(--ink); }
       .trend-stat .big b { color: var(--teal); font-weight: 600; }
-      .trend-stat .nxt { font-family: var(--sans); font-size: .64rem; letter-spacing: .04em; text-transform: uppercase; color: var(--sky-deep); }
+      .trend-stat .nxt { font-family: var(--sans); font-size: .93rem; letter-spacing: .01em; color: var(--sky-deep); }
 
       /* ---------- auto-playing mini-reel inside each card screen ---------- */
       .reel-screen { position: relative; display: flex; flex-direction: column; }
@@ -265,7 +269,7 @@
       .frame.is-active { opacity: 1; transform: translateX(0) scale(1); pointer-events: auto; }
       .frame.is-prev { opacity: 0; transform: translateX(-26px) scale(.985); }
       /* fixed numbered label, pinned top-left of the screen; text swaps as the reel advances */
-      .reel-cap { font-family: var(--sans); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: .5rem; margin-bottom: .7rem; min-height: 1.2rem; white-space: nowrap; }
+      .reel-cap { font-family: var(--sans); font-size: .93rem; letter-spacing: .01em; color: var(--muted); display: flex; align-items: center; gap: .5rem; margin-bottom: .7rem; min-height: 1.2rem; white-space: nowrap; }
       .reel-cap .n { display: grid; place-items: center; width: 1.2rem; height: 1.2rem; border-radius: 50%; background: var(--sky-deep); color: #fff; font-size: .56rem; font-weight: 600; flex: none; }
       .reel-cap .t { transition: opacity .2s ease; }
       .reel-bar { height: 3px; background: rgba(15,23,42,.09); overflow: hidden; }
@@ -297,7 +301,7 @@
       .den-glow { animation: denGlow 2.4s ease-in-out infinite; }
       @keyframes denGlow { 0%,100% { color: var(--ink); } 50% { color: var(--sky-deep); } }
       .slice-row { display: flex; align-items: center; gap: .55rem; }
-      .slice-lab { font-family: var(--mono); font-size: .64rem; color: var(--muted); width: 1.7rem; flex: none; }
+      .slice-lab { font-family: var(--sans); font-size: .74rem; color: var(--muted); width: 1.7rem; flex: none; }
       .slice-bars { position: relative; flex: 1; }
       .slice-bars .row { display: flex; gap: 2px; }
       .slice-bars .row > span { flex: 1; height: 15px; border-radius: 3px; background: rgba(15,23,42,.08); }
@@ -310,19 +314,19 @@
 
       /* journey graph frame */
       .journey svg { display: block; width: 100%; max-width: 250px; max-height: clamp(176px, 24vh, 208px); margin: 0 auto; height: auto; }
-      .journey svg text { font-family: var(--mono); }
-      .journey-legend { display: flex; gap: 1.1rem; justify-content: center; margin-top: .45rem; font-family: var(--sans); font-size: .66rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+      .journey svg text { font-family: var(--sans); }
+      .journey-legend { display: flex; gap: 1.1rem; justify-content: center; margin-top: .45rem; font-family: var(--sans); font-size: .96rem; letter-spacing: .01em; color: var(--muted); }
       .journey-legend i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: .35rem; vertical-align: middle; }
 
       /* teachers: roster + before/after */
       .roster { display: flex; flex-direction: column; gap: .4rem; }
       .roster .r { display: flex; align-items: center; justify-content: space-between; gap: .6rem; font-family: var(--sans); font-size: .78rem; color: var(--ink); padding: .42rem .55rem; border-radius: 8px; background: #fff; border: 1px solid var(--line); }
-      .roster .r .st { color: var(--teal); font-size: .62rem; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+      .roster .r .st { color: var(--teal); font-size: .9rem; letter-spacing: .01em; white-space: nowrap; }
       .roster .more { font-family: var(--sans); font-size: .66rem; letter-spacing: .02em; color: var(--muted); text-align: center; margin-top: .1rem; }
       .recover { display: flex; flex-direction: column; gap: .9rem; align-items: center; text-align: center; }
       .ba { display: flex; align-items: center; justify-content: center; gap: 1.1rem; }
       .ba .col { display: flex; flex-direction: column; align-items: center; gap: .3rem; }
-      .ba .pill2 { font-family: var(--sans); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+      .ba .pill2 { font-family: var(--sans); font-size: .9rem; letter-spacing: .01em; color: var(--muted); }
       .ba .big2 { font-family: var(--serif); font-size: 1.9rem; line-height: 1; }
       .ba .big2.from { color: var(--amber); }
       .ba .big2.to { color: var(--teal); }
@@ -334,7 +338,7 @@
       .kpis { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem; }
       .kpi { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: .7rem .8rem; }
       .kpi .v { font-family: var(--serif); font-size: 1.5rem; line-height: 1; background: linear-gradient(120deg, var(--sky-deep), var(--teal)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-      .kpi .k { margin-top: .4rem; font-family: var(--sans); font-size: .62rem; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+      .kpi .k { margin-top: .4rem; font-family: var(--sans); font-size: .9rem; letter-spacing: .01em; color: var(--muted); }
       .school-trend-note { font-family: var(--sans); font-size: .82rem; line-height: 1.45; letter-spacing: 0; color: var(--muted); text-align: center; }
 
       /* parents: checklist + now-learning + week */
@@ -343,20 +347,20 @@
       .check .ci .bx { width: 17px; height: 17px; border-radius: 5px; display: grid; place-items: center; flex: none; background: var(--teal); color: #fff; font-size: .62rem; }
       .check .ci.todo { color: var(--muted); }
       .check .ci.todo .bx { background: rgba(14,165,233,.14); color: var(--sky-deep); border: 1px solid var(--sky-deep); }
-      .check .ci .tag { margin-left: auto; font-family: var(--sans); font-size: .6rem; letter-spacing: .06em; text-transform: uppercase; color: var(--sky-deep); }
+      .check .ci .tag { margin-left: auto; font-family: var(--sans); font-size: .87rem; letter-spacing: .01em; color: var(--sky-deep); }
       .now { display: flex; flex-direction: column; gap: .7rem; }
       .now-card { background: #fff; border: 1px solid var(--line); border-radius: 11px; padding: .8rem .9rem; display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
-      .now-card .lab { font-family: var(--sans); font-size: .6rem; letter-spacing: .1em; text-transform: uppercase; color: var(--sky-deep); }
+      .now-card .lab { font-family: var(--sans); font-size: .87rem; letter-spacing: .01em; color: var(--sky-deep); }
       .now-card .ttl { font-family: var(--serif); font-size: 1.14rem; color: var(--ink); margin-top: .2rem; }
-      .now-card .pace { font-family: var(--sans); font-size: .62rem; letter-spacing: .04em; text-transform: uppercase; color: var(--teal); text-align: right; line-height: 1.4; }
+      .now-card .pace { font-family: var(--sans); font-size: .9rem; letter-spacing: .01em; color: var(--teal); text-align: right; line-height: 1.4; }
       .wk { display: flex; gap: .6rem; }
       .wk .t { flex: 1; background: #fff; border: 1px solid var(--line); border-radius: 9px; padding: .55rem; text-align: center; }
       .wk .t .v { font-family: var(--serif); font-size: 1.28rem; color: var(--ink); line-height: 1; }
-      .wk .t .k { font-family: var(--sans); font-size: .58rem; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin-top: .3rem; }
+      .wk .t .k { font-family: var(--sans); font-size: .84rem; letter-spacing: .01em; color: var(--muted); margin-top: .3rem; }
 
       /* deck nav */
       .deck-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: clamp(2.8rem,5vh,3.6rem); }
-      .deck-tab { font-family: var(--sans); font-size: .6rem; letter-spacing: .13em; text-transform: uppercase; color: rgba(246,237,226,.7); background: rgba(255,255,255,.04); border: 1px solid rgba(246,237,226,.18); border-radius: 999px; padding: .5rem .9rem; cursor: pointer; transition: color .25s ease, background .25s ease, border-color .25s ease; }
+      .deck-tab { font-family: var(--sans); font-size: .87rem; letter-spacing: .01em; color: rgba(246,237,226,.7); background: rgba(255,255,255,.04); border: 1px solid rgba(246,237,226,.18); border-radius: 999px; padding: .5rem .9rem; cursor: pointer; transition: color .25s ease, background .25s ease, border-color .25s ease; }
       .deck-tab:hover { border-color: rgba(246,237,226,.42); color: var(--paper); }
       .deck-tab.is-active { background: var(--paper); color: var(--ink); border-color: var(--paper); }
       .deck-hint { text-align: center; font-family: var(--sans); font-size: .82rem; letter-spacing: .01em; color: rgba(246,237,226,.5); margin-top: .9rem; }
@@ -377,9 +381,12 @@
 
   <body>
     <div class="container">
-      <header>
-        <div class="wordmark">WizzBox</div>
-        <span class="pill">Private pilot</span>
+      <header class="site-header">
+        <a class="wordmark" href="/">WizzBox</a>
+        <nav class="hdr-links">
+          <a class="pill link" href="/blog/">Blog</a>
+          <span class="pill">Private pilot</span>
+        </nav>
       </header>
 
       <!-- ===================== HERO ===================== -->
@@ -561,7 +568,7 @@
                               <circle cx="200" cy="390" r="11" fill="var(--amber)"/>
                               <path d="M195,390.5 L198.5,394 L205,386" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
                               <!-- labels (bigger) -->
-                              <g font-family="var(--mono)" font-size="18">
+                              <g font-family="var(--sans)" font-size="20.7">
                                 <text x="210" y="34"  text-anchor="middle" fill="var(--ink)">Fractions</text>
                                 <text x="88"  y="176" text-anchor="end"    fill="var(--ink)">Unit fraction</text>
                                 <text x="332" y="176" text-anchor="start"  fill="var(--ink)">Equal share</text>
@@ -875,7 +882,7 @@
 
         <footer>
           <span>© <span id="y"></span> WizzBox</span>
-          <span>Questions? <a class="subtle-link" href="mailto:dev@wizzbox.ai">dev@wizzbox.ai</a></span>
+          <span><a class="subtle-link" href="/blog/">Blog</a> &nbsp;·&nbsp; Questions? <a class="subtle-link" href="mailto:dev@wizzbox.ai">dev@wizzbox.ai</a></span>
         </footer>
       </main>
     </div>

@@ -6,7 +6,7 @@
 <title>WizzBox — A Proposal for Your School</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
   /* ============================================================
      WizzBox — School Pitch Deck
@@ -32,7 +32,6 @@
 
     --serif: "Fraunces", Georgia, "Times New Roman", serif;
     --sans:  "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    --mono:  "Spline Sans Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
     --pad: clamp(2rem, 5.2vw, 6.5rem);
   }
@@ -117,11 +116,10 @@
 
   /* ---------- Typography ---------- */
   .kicker {
-    font-family: var(--mono);
-    font-size: clamp(.66rem, .9vw, .8rem);
+    font-family: var(--sans);
+    font-size: clamp(.96rem, 1.17vw, 1.04rem);
     font-weight: 500;
-    letter-spacing: .26em;
-    text-transform: uppercase;
+    letter-spacing: .01em;
     color: var(--teal);
     display: flex;
     align-items: center;
@@ -193,10 +191,10 @@
   }
   .card .cb { font-size: clamp(.86rem, 1.1vw, .98rem); color: var(--muted); line-height: 1.45; }
   .card .cn {
-    font-family: var(--mono);
-    font-size: .72rem;
+    font-family: var(--sans);
+    font-size: .83rem;
     color: var(--sky-deep);
-    letter-spacing: .12em;
+    letter-spacing: .01em;
     margin-bottom: .9rem;
     display: block;
   }
@@ -227,10 +225,9 @@
   /* pills */
   .pills { display: flex; flex-wrap: wrap; gap: .65rem; }
   .pill {
-    font-family: var(--mono);
-    font-size: .76rem;
-    letter-spacing: .08em;
-    text-transform: uppercase;
+    font-family: var(--sans);
+    font-size: .99rem;
+    letter-spacing: .01em;
     padding: .55rem 1rem;
     border-radius: 100px;
     border: 1px solid var(--line);
@@ -256,7 +253,7 @@
   /* numbered process steps */
   .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(.8rem, 1.8vw, 1.8rem); position: relative; }
   .step .sk {
-    font-family: var(--mono); font-size: .74rem; letter-spacing: .14em; color: var(--sky-deep);
+    font-family: var(--sans); font-size: .85rem; letter-spacing: .01em; color: var(--sky-deep);
     display: flex; align-items: center; gap: .6rem; margin-bottom: .9rem;
   }
   .step .sk b {
@@ -277,9 +274,9 @@
   }
   .tnode { position: relative; }
   .tdot { width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--paper); border: 2px solid var(--teal);
-          display: grid; place-items: center; font-family: var(--mono); font-weight: 600; font-size: .8rem; color: var(--teal);
+          display: grid; place-items: center; font-family: var(--sans); font-weight: 600; font-size: .84rem; color: var(--teal);
           position: relative; z-index: 2; margin-bottom: 1rem; }
-  .twk { font-family: var(--mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--sky-deep); margin-bottom: .35rem; }
+  .twk { font-family: var(--sans); font-size: 1.04rem; letter-spacing: .01em; color: var(--sky-deep); margin-bottom: .35rem; }
   .tt { font-family: var(--serif); font-size: clamp(1rem,1.35vw,1.22rem); font-weight: 500; margin-bottom: .35rem; }
   .tb { font-size: clamp(.82rem,1vw,.93rem); color: var(--muted); line-height: 1.42; }
 
@@ -289,14 +286,14 @@
     padding: clamp(1.2rem,1.8vw,1.7rem); box-shadow: 0 24px 60px -36px rgba(15,23,42,.35);
   }
   .mock-head { display:flex; align-items:center; justify-content:space-between; margin-bottom: 1.2rem; }
-  .mock-title { font-family: var(--mono); font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color: var(--muted); }
+  .mock-title { font-family: var(--sans); font-size:1.04rem; letter-spacing: .01em; color: var(--muted); }
   .dots3 { display:flex; gap:.4rem; }
   .dots3 i { width:.5rem; height:.5rem; border-radius:50%; background: var(--line); }
   .bar-row { display:flex; align-items:center; gap:.9rem; margin: .7rem 0; }
   .bar-name { font-size:.82rem; width: 5.2rem; color: var(--ink); flex: none; }
   .bar-track { flex:1; height:.62rem; background: var(--line); border-radius:100px; overflow:hidden; }
   .bar-fill { height:100%; border-radius:100px; background: linear-gradient(90deg, var(--sky), var(--teal)); }
-  .bar-val { font-family: var(--mono); font-size:.74rem; color: var(--muted); width: 2.6rem; text-align:right; flex:none; }
+  .bar-val { font-family: var(--sans); font-size:.85rem; color: var(--muted); width: 2.6rem; text-align:right; flex:none; }
   .bar-row.weak .bar-fill { background: linear-gradient(90deg, #e0a05a, var(--amber)); }
   .bar-row.weak .bar-val { color: var(--amber); }
 
@@ -322,7 +319,7 @@
               font-size: clamp(3.4rem, 9vw, 7.5rem); }
   .wordmark .dot { color: var(--sky); }
 
-  .foot { display:flex; align-items:center; gap:1rem; font-family:var(--mono); font-size:.74rem; letter-spacing:.1em; color:var(--muted); }
+  .foot { display:flex; align-items:center; gap:1rem; font-family:var(--sans); font-size:.85rem; letter-spacing: .01em; color:var(--muted); }
   .foot .em { color: var(--ink); }
   .s-ink .foot { color: rgba(246,237,226,.6); }
   .s-ink .foot .em { color: var(--paper); }
@@ -339,7 +336,7 @@
   .deck-nav {
     position: fixed; bottom: 1.4rem; right: 1.6rem; z-index: 50;
     display:flex; align-items:center; gap:.6rem;
-    font-family: var(--mono); font-size:.78rem; color: var(--muted);
+    font-family: var(--sans); font-size:.82rem; color: var(--muted);
     background: rgba(251,246,239,.7); backdrop-filter: blur(8px);
     border: 1px solid var(--line); border-radius: 100px; padding: .4rem .55rem;
   }
@@ -359,10 +356,10 @@
   .deck-dots button.on { width:1.5rem; border-radius:100px; background: var(--navy); }
 
   .hint { position: fixed; bottom: 1.7rem; left:50%; transform: translateX(-50%); z-index:50;
-          font-family: var(--mono); font-size:.7rem; letter-spacing:.12em; color: var(--muted);
-          opacity:.7; transition: opacity .4s ease; text-transform: uppercase; }
+          font-family: var(--sans); font-size:1.01rem; letter-spacing: .01em; color: var(--muted);
+          opacity:.7; transition: opacity .4s ease; }
   .hint.gone { opacity:0; pointer-events:none; }
-  .hint kbd { font-family: var(--mono); background: var(--paper-2); border:1px solid var(--line);
+  .hint kbd { font-family: var(--sans); background: var(--paper-2); border:1px solid var(--line);
               border-radius:5px; padding:.05rem .4rem; color: var(--ink); }
 
   /* ---------- Responsive ---------- */
@@ -493,11 +490,11 @@
           <circle cx="310" cy="170" r="11" fill="var(--sky-deep)"/>
           <!-- broken / missing prerequisite -->
           <circle cx="200" cy="300" r="16" fill="#fff" stroke="var(--amber)" stroke-width="3" stroke-dasharray="5 4"/>
-          <text x="200" y="306" text-anchor="middle" font-family="var(--mono)" font-size="18" fill="var(--amber)" font-weight="700">!</text>
+          <text x="200" y="306" text-anchor="middle" font-family="var(--sans)" font-size="20.7" fill="var(--amber)" font-weight="700">!</text>
           <circle cx="70"  cy="320" r="10" fill="var(--navy)" opacity=".5"/>
           <circle cx="350" cy="320" r="10" fill="var(--navy)" opacity=".5"/>
           <circle cx="200" cy="390" r="12" fill="var(--navy)" opacity=".35"/>
-          <text x="200" y="350" text-anchor="middle" font-family="var(--mono)" font-size="12" fill="var(--amber)" letter-spacing="2">MISSING PREREQUISITE</text>
+          <text x="200" y="350" text-anchor="middle" font-family="var(--sans)" font-size="13.8" fill="var(--amber)">Missing prerequisite</text>
         </svg>
       </div>
     </div>
@@ -531,22 +528,22 @@
     </div>
     <div class="steps" data-r style="--d:2; margin-top: clamp(2rem,4vh,3.2rem); max-width:1180px;">
       <div class="step">
-        <div class="sk"><b>1</b> DIAGNOSE</div>
+        <div class="sk"><b>1</b> Diagnose</div>
         <div class="st">Adaptive assessment</div>
         <div class="sb">A short, smart quiz pinpoints the exact concept each student is missing.</div>
       </div>
       <div class="step">
-        <div class="sk"><b>2</b> TEACH</div>
+        <div class="sk"><b>2</b> Teach</div>
         <div class="st">Cinematic lesson</div>
         <div class="sb">A narrated, animated lesson is built around that specific gap.</div>
       </div>
       <div class="step">
-        <div class="sk"><b>3</b> CHECK</div>
+        <div class="sk"><b>3</b> Check</div>
         <div class="st">Mastery checkpoint</div>
         <div class="sb">A checkpoint confirms understanding before anything moves forward.</div>
       </div>
       <div class="step">
-        <div class="sk"><b>4</b> ADAPT</div>
+        <div class="sk"><b>4</b> Adapt</div>
         <div class="st">Re-route the path</div>
         <div class="sb">The orchestrator drills deeper or advances — automatically, per student.</div>
       </div>
@@ -586,9 +583,9 @@
           <div class="bar-row"><span class="bar-name" style="width:auto; flex:1; opacity:.55;">B · 4/10</span></div>
           <div class="bar-row"><span class="bar-name" style="width:auto; flex:1; opacity:.55;">C · 4/24</span></div>
           <div class="rule" style="margin:1rem 0;"></div>
-          <div style="display:flex; justify-content:space-between; font-family:var(--mono); font-size:.74rem; color:var(--muted); letter-spacing:.06em;">
-            <span>DIFFICULTY <b style="color:var(--sky-deep)">6 / 10</b></span>
-            <span>NODE <b style="color:var(--teal)">fractions.lcm</b></span>
+          <div style="display:flex; justify-content:space-between; font-family:var(--sans); font-size:.85rem; color:var(--muted); letter-spacing: .01em;">
+            <span>Difficulty <b style="color:var(--sky-deep)">6 / 10</b></span>
+            <span>Node <b style="color:var(--teal)">fractions.lcm</b></span>
           </div>
         </div>
       </div>
@@ -630,8 +627,8 @@
               <rect x="138" y="13" width="3" height="14" rx="1.5" fill="rgba(246,237,226,.3)"/>
             </g>
           </svg>
-          <div style="display:flex; justify-content:space-between; font-family:var(--mono); font-size:.72rem; color:rgba(246,237,226,.55); letter-spacing:.06em; margin-top:1rem;">
-            <span>● NARRATING</span><span>SUBTITLES ON</span><span>01:12 / 04:30</span>
+          <div style="display:flex; justify-content:space-between; font-family:var(--sans); font-size:.83rem; color:rgba(246,237,226,.55); letter-spacing: .01em; margin-top:1rem;">
+            <span>● Narrating</span><span>Subtitles on</span><span>01:12 / 04:30</span>
           </div>
         </div>
       </div>
@@ -681,12 +678,12 @@
           <!-- current -->
           <circle cx="230" cy="200" r="17" fill="var(--sky)"/>
           <circle cx="230" cy="200" r="24" fill="none" stroke="var(--sky)" stroke-width="2" opacity=".4" class="pulse"/>
-          <text x="230" y="206" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">NOW</text>
+          <text x="230" y="206" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">Now</text>
           <!-- locked / future -->
           <circle cx="200" cy="60"  r="12" fill="var(--navy)" opacity=".3"/>
           <circle cx="320" cy="110" r="13" fill="#fff" stroke="var(--sky)" stroke-width="2.5" stroke-dasharray="5 4"/>
           <circle cx="190" cy="320" r="12" fill="var(--navy)" opacity=".22"/>
-          <text x="230" y="270" text-anchor="middle" font-family="var(--mono)" font-size="11" fill="var(--teal)" letter-spacing="2">PERSONALISED PATH</text>
+          <text x="230" y="270" text-anchor="middle" font-family="var(--sans)" font-size="12.6" fill="var(--teal)">Personalised path</text>
         </svg>
       </div>
     </div>
@@ -740,7 +737,7 @@
           <div class="bar-row"><span class="bar-name">Meera</span><div class="bar-track"><div class="bar-fill" style="width:85%"></div></div><span class="bar-val">85%</span></div>
           <div class="bar-row weak"><span class="bar-name">Rohan</span><div class="bar-track"><div class="bar-fill" style="width:48%"></div></div><span class="bar-val">48%</span></div>
           <div class="rule" style="margin:1rem 0 .8rem;"></div>
-          <div style="font-family:var(--mono); font-size:.74rem; color:var(--amber); letter-spacing:.04em;">
+          <div style="font-family:var(--sans); font-size:.85rem; color:var(--amber); letter-spacing: .01em;">
             ⚑ 2 students stuck on <b>fractions.lcm</b> → lesson auto-assigned
           </div>
         </div>
@@ -827,17 +824,17 @@
     </div>
     <div class="cards three" data-r style="--d:2; margin-top: clamp(2rem,4vh,3rem); max-width: 1100px;">
       <div class="card">
-        <span class="cn">STUDENTS</span>
+        <span class="cn">Students</span>
         <div class="ct">Gaps closed, not hidden</div>
         <div class="cb">Each child learns at their own pace, with prerequisites filled before moving on.</div>
       </div>
       <div class="card">
-        <span class="cn">TEACHERS</span>
+        <span class="cn">Teachers</span>
         <div class="ct">Time back, insight forward</div>
         <div class="cb">Less time marking and guessing; precise, per-concept visibility into every student.</div>
       </div>
       <div class="card">
-        <span class="cn">SCHOOL</span>
+        <span class="cn">School</span>
         <div class="ct">A measurable edge</div>
         <div class="cb">Curriculum-aligned, data-backed personalised learning — across grades and sections.</div>
       </div>

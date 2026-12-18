@@ -1,0 +1,113 @@
+<!doctype html>
+<!--
+  WizzBox blog post template. Not published (GitHub Pages skips folders that start with "_").
+
+  To add a post:
+    1. Copy this folder to blog/<slug>/ (lower-case words joined by dashes, e.g. blog/one-question-per-sub-concept/).
+    2. Replace every TODO below. Keep the class names: blog/assets/blog.css styles them, the same on every device.
+    3. On blog/index.html, put the new post in the "lead-post" block (text left, art right), add a row for it
+       at the top of the "All posts" table, and update the post count.
+
+  Building blocks for the article (use any, in any order):
+    <h2 id="...">          a section; it is added to the contents list automatically (data-toc="Short name" to shorten it)
+    <p>                    reading text (serif)
+    <aside class="note">   a margin note: sits in the right margin on wide screens, inline on phones. Keep it short.
+    <div class="how wide"> "How WizzBox does it": a wide dark panel; its points sit side by side (2 to 4 work best)
+    <div class="split wide"> a two-box comparison
+    <div class="pull wide">  a big quote between rules
+  A .wide block spans the reading column and the margin.
+
+  Hero art: <div class="brain-art art"> draws the brain graph (blog/assets/brain-art.js). For other art, use
+  <img class="art" src="/blog/assets/<file>" alt="" />. The art sits behind the title, faded.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TODO title · WizzBox Blog</title>
+    <meta name="description" content="TODO one sentence about the post." />
+    <meta property="og:title" content="TODO title" />
+    <meta property="og:description" content="TODO one sentence about the post." />
+    <meta property="og:type" content="article" />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,340;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/blog/assets/blog.css" />
+    <script src="/blog/assets/blog.js" defer></script>
+    <script src="/blog/assets/brain-art.js" defer></script>
+  </head>
+
+  <body>
+    <section class="post-hero">
+      <div class="brain-art art" aria-hidden="true"></div>
+      <div class="wrap">
+        <header class="site-header">
+          <a class="wordmark" href="/">WizzBox</a>
+          <nav class="hdr-links">
+            <a class="pill link" href="/blog/" aria-current="page">Blog</a>
+            <span class="pill">Private pilot</span>
+          </nav>
+        </header>
+      </div>
+      <div class="hero-body wrap">
+        <div class="kicker center">TODO Topic · Topic</div>
+        <h1>TODO Title, <span class="accent">accent words.</span></h1>
+        <p class="dek">TODO one or two sentences that say what the post is about.</p>
+        <div class="byline"><span><b>WizzBox</b> team</span><span>TODO Month YYYY</span><span>TODO n min read</span></div>
+        <a class="start" href="#intro">Start reading <span class="arr" aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <div class="wrap post-layout">
+      <nav class="toc" aria-label="Contents"><div class="toc-title">Contents</div><ol></ol></nav>
+
+      <article class="post">
+        <p class="lede" id="intro" data-toc="Introduction">TODO opening paragraph. Its first letter becomes a large drop cap.</p>
+
+        <h2 id="first-section">TODO First section.</h2>
+        <aside class="note"><span class="lab">TODO Term</span><p>TODO a one or two sentence aside.</p></aside>
+        <p>TODO text.</p>
+        <div class="how wide">
+          <div class="how-head">How WizzBox does it</div>
+          <ul>
+            <li><span class="si">01</span><span class="k">TODO point</span>TODO one or two sentences.</li>
+            <li><span class="si">02</span><span class="k">TODO point</span>TODO one or two sentences.</li>
+            <li><span class="si">03</span><span class="k">TODO point</span>TODO one or two sentences.</li>
+          </ul>
+        </div>
+
+        <h2 id="second-section">TODO Second section.</h2>
+        <p>TODO text.</p>
+        <div class="split wide">
+          <div class="ai"><span class="lab">TODO left label</span><h3>TODO</h3><ul><li>TODO</li><li>TODO</li></ul></div>
+          <div class="pi"><span class="lab">TODO right label</span><h3>TODO <span class="accent">highlight</span></h3><ul><li>TODO</li><li>TODO</li></ul></div>
+        </div>
+        <div class="pull wide"><p>TODO a short line.<br /><span class="accent">TODO its turn.</span></p></div>
+
+        <h2 id="closing">TODO Closing section.</h2>
+        <p>TODO text.</p>
+        <p class="closing">TODO the last line, a little larger.</p>
+      </article>
+    </div>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="cta">
+          <div>
+            <div class="kicker">Private pilot</div>
+            <h2>TODO call to action, <span class="accent">accent words.</span></h2>
+          </div>
+          <div class="actions">
+            <a class="btn" href="mailto:dev@wizzbox.ai?subject=Waitlist%20Request%20-%20WizzBox">Join the waitlist <span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn ghost" href="/blog/">More posts <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <footer>
+          <span>© <span id="y"></span> WizzBox</span>
+          <span><a class="subtle-link" href="/blog/">Blog</a> &nbsp;·&nbsp; Questions? <a class="subtle-link" href="mailto:dev@wizzbox.ai">dev@wizzbox.ai</a></span>
+        </footer>
+      </div>
+    </section>
+  </body>
+</html>

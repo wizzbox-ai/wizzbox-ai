@@ -6,7 +6,7 @@
 <title>WizzBox: A Proposal for Your School</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
   /* ============================================================
      WizzBox: School Pitch Deck
@@ -32,7 +32,6 @@
 
     --serif: "Fraunces", Georgia, "Times New Roman", serif;
     --sans:  "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    --mono:  "Spline Sans Mono", ui-monospace, "SF Mono", Menlo, monospace;
     --hand:  "Caveat", "Bradley Hand", "Comic Sans MS", cursive;
 
     --pad: clamp(2rem, 5.2vw, 6.5rem);
@@ -127,11 +126,10 @@
 
   /* ---------- Typography ---------- */
   .kicker {
-    font-family: var(--mono);
-    font-size: clamp(.66rem, .9vw, .8rem);
+    font-family: var(--sans);
+    font-size: clamp(.96rem, 1.17vw, 1.04rem);
     font-weight: 500;
-    letter-spacing: .26em;
-    text-transform: uppercase;
+    letter-spacing: .01em;
     color: var(--teal);
     display: flex;
     align-items: center;
@@ -208,10 +206,10 @@
   }
   .card .cb { font-size: clamp(.86rem, 1.1vw, .98rem); color: var(--muted); line-height: 1.45; }
   .card .cn {
-    font-family: var(--mono);
-    font-size: .72rem;
+    font-family: var(--sans);
+    font-size: .83rem;
     color: var(--sky-deep);
-    letter-spacing: .12em;
+    letter-spacing: .01em;
     margin-bottom: .9rem;
     display: block;
   }
@@ -242,10 +240,9 @@
   /* pills */
   .pills { display: flex; flex-wrap: wrap; gap: .65rem; }
   .pill {
-    font-family: var(--mono);
-    font-size: .76rem;
-    letter-spacing: .08em;
-    text-transform: uppercase;
+    font-family: var(--sans);
+    font-size: .99rem;
+    letter-spacing: .01em;
     padding: .55rem 1rem;
     border-radius: 100px;
     border: 1px solid var(--line);
@@ -271,7 +268,7 @@
   /* numbered process steps */
   .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(.8rem, 1.8vw, 1.8rem); position: relative; }
   .step .sk {
-    font-family: var(--mono); font-size: .74rem; letter-spacing: .14em; color: var(--sky-deep);
+    font-family: var(--sans); font-size: .85rem; letter-spacing: .01em; color: var(--sky-deep);
     display: flex; align-items: center; gap: .6rem; margin-bottom: .9rem;
   }
   .step .sk b {
@@ -292,9 +289,9 @@
   }
   .tnode { position: relative; }
   .tdot { width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--paper); border: 2px solid var(--teal);
-          display: grid; place-items: center; font-family: var(--mono); font-weight: 600; font-size: .8rem; color: var(--teal);
+          display: grid; place-items: center; font-family: var(--sans); font-weight: 600; font-size: .84rem; color: var(--teal);
           position: relative; z-index: 2; margin-bottom: 1rem; }
-  .twk { font-family: var(--mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--sky-deep); margin-bottom: .35rem; }
+  .twk { font-family: var(--sans); font-size: 1.04rem; letter-spacing: .01em; color: var(--sky-deep); margin-bottom: .35rem; }
   .tt { font-family: var(--serif); font-size: clamp(1rem,1.35vw,1.22rem); font-weight: 500; margin-bottom: .35rem; }
   .tb { font-size: clamp(.82rem,1vw,.93rem); color: var(--muted); line-height: 1.42; }
 
@@ -304,14 +301,14 @@
     padding: clamp(1.2rem,1.8vw,1.7rem); box-shadow: 0 24px 60px -36px rgba(15,23,42,.35);
   }
   .mock-head { display:flex; align-items:center; justify-content:space-between; margin-bottom: 1.2rem; }
-  .mock-title { font-family: var(--mono); font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color: var(--muted); }
+  .mock-title { font-family: var(--sans); font-size:1.04rem; letter-spacing: .01em; color: var(--muted); }
   .dots3 { display:flex; gap:.4rem; }
   .dots3 i { width:.5rem; height:.5rem; border-radius:50%; background: var(--line); }
   .bar-row { display:flex; align-items:center; gap:.9rem; margin: .7rem 0; }
   .bar-name { font-size:.82rem; width: 5.2rem; color: var(--ink); flex: none; }
   .bar-track { flex:1; height:.62rem; background: var(--line); border-radius:100px; overflow:hidden; }
   .bar-fill { height:100%; border-radius:100px; background: linear-gradient(90deg, var(--sky), var(--teal)); }
-  .bar-val { font-family: var(--mono); font-size:.74rem; color: var(--muted); width: 2.6rem; text-align:right; flex:none; }
+  .bar-val { font-family: var(--sans); font-size:.85rem; color: var(--muted); width: 2.6rem; text-align:right; flex:none; }
   .bar-row.weak .bar-fill { background: linear-gradient(90deg, #e0a05a, var(--amber)); }
   .bar-row.weak .bar-val { color: var(--amber); }
 
@@ -370,10 +367,10 @@
   .heat-h, .heat-rl, .heat-c { z-index:1; }
   .heat-h { position:relative; }
   .heat-h span { position:absolute; left:5px; bottom:2px; transform-origin:left bottom; transform:rotate(-45deg);
-                 white-space:nowrap; font-family:var(--mono); font-size:.6rem; font-weight:700; letter-spacing:.02em; color:var(--ink); }
+                 white-space:nowrap; font-family:var(--sans); font-size:.69rem; font-weight:700; letter-spacing:.02em; color:var(--ink); }
   .heat-rl { position:relative; }
   .heat-rl span { position:absolute; right:7px; bottom:20px; transform-origin:right bottom; transform:rotate(-45deg);
-                  white-space:nowrap; font-family:var(--mono); font-size:.6rem; font-weight:700; letter-spacing:.02em; color:var(--ink); }
+                  white-space:nowrap; font-family:var(--sans); font-size:.69rem; font-weight:700; letter-spacing:.02em; color:var(--ink); }
   .heat-c { position:relative; border:1px solid rgba(15,23,42,.22); border-radius:4px; background:var(--paper); overflow:hidden; }
   .heat-c .hb { position:absolute; left:0; top:0; bottom:0; min-width:3px; }
   .heat-chip { display:inline-block; width:8px; height:8px; border-radius:2px; margin-right:.3rem; vertical-align:middle; }
@@ -383,7 +380,7 @@
               font-size: clamp(3.4rem, 9vw, 7.5rem); }
   .wordmark .dot { color: var(--sky); }
 
-  .foot { display:flex; align-items:center; gap:1rem; font-family:var(--mono); font-size:.74rem; letter-spacing:.1em; color:var(--muted); }
+  .foot { display:flex; align-items:center; gap:1rem; font-family:var(--sans); font-size:.85rem; letter-spacing: .01em; color:var(--muted); }
   .foot .em { color: var(--ink); }
   .s-ink .foot { color: rgba(246,237,226,.6); }
   .s-ink .foot .em { color: var(--paper); }
@@ -400,7 +397,7 @@
   .deck-nav {
     position: fixed; bottom: 1.4rem; right: 1.6rem; z-index: 50;
     display:flex; align-items:center; gap:.6rem;
-    font-family: var(--mono); font-size:.78rem; color: var(--muted);
+    font-family: var(--sans); font-size:.82rem; color: var(--muted);
     background: rgba(251,246,239,.7); backdrop-filter: blur(8px);
     border: 1px solid var(--line); border-radius: 100px; padding: .4rem .55rem;
   }
@@ -434,10 +431,10 @@
   .deck-dots button.on { width:1.5rem; border-radius:100px; background: var(--navy); }
 
   .hint { position: fixed; bottom: 1.7rem; left:50%; transform: translateX(-50%); z-index:50;
-          font-family: var(--mono); font-size:.7rem; letter-spacing:.12em; color: var(--muted);
-          opacity:.7; transition: opacity .4s ease; text-transform: uppercase; }
+          font-family: var(--sans); font-size:1.01rem; letter-spacing: .01em; color: var(--muted);
+          opacity:.7; transition: opacity .4s ease; }
   .hint.gone { opacity:0; pointer-events:none; }
-  .hint kbd { font-family: var(--mono); background: var(--paper-2); border:1px solid var(--line);
+  .hint kbd { font-family: var(--sans); background: var(--paper-2); border:1px solid var(--line);
               border-radius:5px; padding:.05rem .4rem; color: var(--ink); }
 
   /* ---------- Responsive ---------- */
@@ -498,8 +495,8 @@
   /* comparison table: question banks vs WizzBox */
   .vs { display:grid; grid-template-columns: .9fr 1.2fr 1.3fr; max-width:1180px; margin-top: clamp(1.2rem,2.8vh,2.4rem); border-top:1px solid rgba(246,237,226,.16); }
   .vs > div { padding: .72rem 1.1rem; border-bottom:1px solid rgba(246,237,226,.12); font-size: clamp(.88rem,1.12vw,1.02rem); line-height:1.42; color: rgba(246,237,226,.6); }
-  .vs .vh { font-family:var(--mono); font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color: rgba(246,237,226,.5); }
-  .vs .vk { font-family:var(--mono); font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; color: var(--teal-br); padding-top:.88rem; }
+  .vs .vh { font-family:var(--sans); font-size:.99rem; letter-spacing: .01em; color: rgba(246,237,226,.5); }
+  .vs .vk { font-family:var(--sans); font-size:.99rem; letter-spacing: .01em; color: var(--teal-br); padding-top:.88rem; }
   .vs .vw { color: var(--paper); background: rgba(14,165,233,.09); }
   .vs .vh.vw { color: var(--sky); }
 
@@ -507,13 +504,13 @@
   .quote { font-family: var(--serif); font-size: clamp(1.05rem,1.55vw,1.38rem); line-height:1.34; letter-spacing:-.01em; color: var(--ink); }
   .quote::before { content: "\201C"; color: var(--sky-deep); margin-right:.08em; }
   .quote::after  { content: "\201D"; color: var(--sky-deep); margin-left:.04em; }
-  .quote-by { margin-top:.8rem; font-family:var(--mono); font-size:.68rem; letter-spacing:.12em; text-transform:uppercase; color: var(--muted); }
+  .quote-by { margin-top:.8rem; font-family:var(--sans); font-size:.99rem; letter-spacing: .01em; color: var(--muted); }
 
   /* HCF evidence bars */
   .hq { font-family: var(--serif); font-size: clamp(.98rem,1.3vw,1.14rem); margin: .2rem 0 .5rem; line-height:1.3; }
-  .hq-sub { font-family: var(--mono); font-size:.6rem; letter-spacing:.13em; text-transform:uppercase; color: var(--muted); }
+  .hq-sub { font-family: var(--sans); font-size:.87rem; letter-spacing: .01em; color: var(--muted); }
   .bar-row.hcf { margin:.38rem 0; }
-  .bar-row.hcf .bar-name { font-family: var(--mono); font-size:.76rem; width:3.4rem; }
+  .bar-row.hcf .bar-name { font-family: var(--sans); font-size:.8rem; width:3.4rem; }
   .bar-row.hcf .bar-fill { background: linear-gradient(90deg, #e0a05a, var(--amber)); }
   .bar-row.hcf.ok .bar-name, .bar-row.hcf.ok .bar-val { color: var(--teal); font-weight:700; }
   .bar-row.hcf.ok .bar-fill { background: var(--teal); }
@@ -529,7 +526,7 @@
   .price.featured { border-color: var(--sky); box-shadow: 0 18px 50px -34px rgba(2,132,199,.55); }
   .price-strip { display:grid; grid-template-columns: repeat(3,1fr); gap: clamp(.9rem,1.6vw,1.4rem); max-width:1180px; margin-top: clamp(1rem,2vh,1.4rem); }
   .price-strip > div { border-top: 2px solid var(--line); padding-top:.7rem; font-size: clamp(.84rem,1.05vw,.96rem); color: var(--muted); line-height:1.4; }
-  .price-strip b { display:block; font-family: var(--mono); font-size:.66rem; letter-spacing:.13em; text-transform:uppercase; color: var(--sky-deep); font-weight:500; margin-bottom:.3rem; }
+  .price-strip b { display:block; font-family: var(--sans); font-size:.96rem; letter-spacing: .01em; color: var(--sky-deep); font-weight:500; margin-bottom:.3rem; }
   .price-strip strong { color: var(--ink); font-weight:600; }
   .fine { margin-top: clamp(.9rem,1.8vh,1.3rem); font-size: .8rem; color: var(--muted); max-width: 1180px; }
 
@@ -552,17 +549,17 @@
   .ladder .rung-bar { width:100%; height:var(--h); border-radius:10px 10px 0 0; position:relative;
                       background:linear-gradient(180deg, rgba(14,165,233,.5), rgba(14,165,233,.06));
                       border:1px solid rgba(14,165,233,.4); border-bottom:0; }
-  .ladder .rung-bar span { position:absolute; top:.55rem; left:.7rem; font-family:var(--mono); font-size:.7rem; letter-spacing:.1em; color:var(--paper); }
+  .ladder .rung-bar span { position:absolute; top:.55rem; left:.7rem; font-family:var(--sans); font-size:.8rem; letter-spacing: .01em; color:var(--paper); }
   .ladder > div:last-child .rung-bar { background:linear-gradient(180deg, rgba(61,181,167,.75), rgba(61,181,167,.1)); border-color:rgba(61,181,167,.7);
                                        box-shadow:0 0 34px -6px rgba(61,181,167,.55); }
-  .ladder .rk { font-family:var(--mono); font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; color:var(--sky); margin-bottom:.45rem; }
+  .ladder .rk { font-family:var(--sans); font-size:.99rem; letter-spacing: .01em; color:var(--sky); margin-bottom:.45rem; }
   .ladder > div:last-child .rk { color:var(--teal-br); }
   .ladder .rt { font-family:var(--serif); font-size:clamp(1.05rem,1.5vw,1.32rem); font-weight:500; color:var(--paper); margin-bottom:.35rem; letter-spacing:-.01em; }
   .ladder .rb { font-size:clamp(.86rem,1.08vw,.98rem); line-height:1.45; color:rgba(246,237,226,.62); }
 
   .terms { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(1rem,2.4vw,2.4rem); max-width:1180px; margin-top:clamp(1.6rem,3.5vh,2.6rem); }
   .terms > div { border-top:1px solid var(--ink); padding-top:.85rem; }
-  .terms b { display:block; font-family:var(--mono); font-size:.66rem; font-weight:500; letter-spacing:.14em; text-transform:uppercase; color:var(--sky-deep); margin-bottom:.45rem; }
+  .terms b { display:block; font-family:var(--sans); font-size:.96rem; font-weight:500; letter-spacing: .01em; color:var(--sky-deep); margin-bottom:.45rem; }
   .terms .tt2 { font-family:var(--serif); font-size:clamp(1.05rem,1.45vw,1.28rem); font-weight:500; letter-spacing:-.01em; color:var(--ink); margin-bottom:.3rem; }
   .terms p { font-size:clamp(.84rem,1.05vw,.96rem); color:var(--muted); line-height:1.45; }
 
@@ -663,8 +660,8 @@
           <g filter="url(#sealInk)">
             <circle cx="100" cy="100" r="94" fill="url(#sealDisc)" stroke="var(--sky)" stroke-opacity=".7" stroke-width="1.3"/>
             <circle cx="100" cy="100" r="88.5" stroke="var(--sky)" stroke-opacity=".55" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="0.1 4.2"/>
-            <text font-family="var(--mono)" font-size="10.5" font-weight="500" fill="var(--sky)">
-              <textPath href="#sealArc" textLength="471" lengthAdjust="spacing">OUR PROMISE • OUR PROMISE • OUR PROMISE •&#160;</textPath>
+            <text font-family="var(--sans)" font-size="12.1" font-weight="500" fill="var(--sky)">
+              <textPath href="#sealArc" textLength="471" lengthAdjust="spacing">Our promise • Our promise • Our promise •&#160;</textPath>
             </text>
             <circle cx="100" cy="100" r="64" stroke="var(--sky)" stroke-opacity=".7" stroke-width="1"/>
 
@@ -701,7 +698,7 @@
         <div class="mock">
           <div class="mock-head" style="margin-bottom:.6rem; gap:.4rem 1rem; flex-wrap:wrap;">
             <span class="mock-title">How it's measured</span>
-            <span style="font-family:var(--mono); font-size:.66rem; letter-spacing:.12em; color:var(--sky-deep);">Class average · your test</span>
+            <span style="font-family:var(--sans); font-size:.76rem; letter-spacing: .01em; color:var(--sky-deep);">Class average · your test</span>
           </div>
           <!-- Illustrative and deliberately exaggerated: the point is the lift, not the size of it.
                Before: mean x=166.8, sd 13. After: mean x=280.8, sd 11, same area. Axis at y=196. -->
@@ -733,17 +730,17 @@
             <text x="223.8" y="16" text-anchor="middle" font-family="var(--serif)" font-size="14.5" font-style="italic" font-weight="500" fill="var(--ink)">the rise you measure</text>
 
             <!-- curve labels -->
-            <text x="132" y="74" text-anchor="end" font-family="var(--mono)" font-size="8.5" letter-spacing="1.4" fill="var(--muted)">BEFORE</text>
+            <text x="132" y="74" text-anchor="end" font-family="var(--sans)" font-size="9.8" fill="var(--muted)">Before</text>
             <text x="132" y="89" text-anchor="end" font-family="var(--sans)" font-size="12" font-weight="600" fill="var(--ink)">Your class today</text>
-            <text x="318" y="62" font-family="var(--mono)" font-size="8.5" letter-spacing="1.4" fill="var(--teal)">AFTER</text>
+            <text x="318" y="62" font-family="var(--sans)" font-size="9.8" fill="var(--teal)">After</text>
             <text x="318" y="77" font-family="var(--sans)" font-size="12" font-weight="600" fill="var(--ink)">With WizzBox</text>
 
             <!-- axis -->
             <line x1="30" y1="196" x2="410" y2="196" stroke="var(--ink)" stroke-opacity=".35" stroke-width="1"/>
-            <text x="30"  y="214" text-anchor="start" font-family="var(--mono)" font-size="8" letter-spacing="1" fill="var(--muted)">LOWER</text>
-            <text x="410" y="214" text-anchor="end"   font-family="var(--mono)" font-size="8" letter-spacing="1" fill="var(--muted)">HIGHER</text>
-            <text x="166.8" y="214" text-anchor="middle" font-family="var(--mono)" font-size="8.5" letter-spacing="1.2" fill="var(--muted)">WEEK 0</text>
-            <text x="280.8" y="214" text-anchor="middle" font-family="var(--mono)" font-size="8.5" letter-spacing="1.2" fill="var(--teal)" font-weight="600">WEEK 8</text>
+            <text x="30"  y="214" text-anchor="start" font-family="var(--sans)" font-size="9.2" fill="var(--muted)">Lower</text>
+            <text x="410" y="214" text-anchor="end"   font-family="var(--sans)" font-size="9.2" fill="var(--muted)">Higher</text>
+            <text x="166.8" y="214" text-anchor="middle" font-family="var(--sans)" font-size="9.8" fill="var(--muted)">Week 0</text>
+            <text x="280.8" y="214" text-anchor="middle" font-family="var(--sans)" font-size="9.8" fill="var(--teal)" font-weight="600">Week 8</text>
           </svg>
         </div>
       </div>
@@ -784,8 +781,8 @@
       <!-- one exam, one score each → the spread it hides -->
       <div class="side-visual problem-viz" data-r style="--d:3;">
         <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:.7rem;">
-          <span style="font-family:var(--mono); font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted);">One exam · one number</span>
-          <span style="font-family:var(--mono); font-size:.68rem; letter-spacing:.12em; color:var(--sky-deep);">Class of 30</span>
+          <span style="font-family:var(--sans); font-size:.99rem; letter-spacing: .01em; color:var(--muted);">One exam · one number</span>
+          <span style="font-family:var(--sans); font-size:.78rem; letter-spacing: .01em; color:var(--sky-deep);">Class of 30</span>
         </div>
         <svg viewBox="0 0 400 270" width="100%" style="display:block;" fill="none" aria-hidden="true">
           <defs>
@@ -811,9 +808,9 @@
           <rect x="40" y="114" width="320" height="18" rx="9" fill="none" stroke="var(--line)" stroke-width="1"/>
 
           <!-- band labels -->
-          <text x="93"  y="148" text-anchor="middle" font-family="var(--mono)" font-size="10" letter-spacing="1.5" fill="var(--muted)">LOWER</text>
-          <text x="200" y="148" text-anchor="middle" font-family="var(--mono)" font-size="10" letter-spacing="1.5" fill="var(--muted)">MID</text>
-          <text x="307" y="148" text-anchor="middle" font-family="var(--mono)" font-size="10" letter-spacing="1.5" fill="var(--muted)">HIGHER</text>
+          <text x="93"  y="148" text-anchor="middle" font-family="var(--sans)" font-size="11.5" fill="var(--muted)">Lower</text>
+          <text x="200" y="148" text-anchor="middle" font-family="var(--sans)" font-size="11.5" fill="var(--muted)">Mid</text>
+          <text x="307" y="148" text-anchor="middle" font-family="var(--sans)" font-size="11.5" fill="var(--muted)">Higher</text>
 
           <!-- LEFT persona under LOWER, low score -->
           <g fill="var(--muted)">
@@ -914,13 +911,13 @@
           <circle cx="310" cy="170" r="11" fill="var(--sky-deep)"/>
           <!-- broken / missing prerequisite -->
           <circle cx="200" cy="300" r="16" fill="#fff" stroke="var(--amber)" stroke-width="3" stroke-dasharray="5 4"/>
-          <text x="200" y="306" text-anchor="middle" font-family="var(--mono)" font-size="18" fill="var(--amber)" font-weight="700">!</text>
+          <text x="200" y="306" text-anchor="middle" font-family="var(--sans)" font-size="20.7" fill="var(--amber)" font-weight="700">!</text>
           <circle cx="70"  cy="320" r="10" fill="var(--navy)" opacity=".5"/>
           <circle cx="350" cy="320" r="10" fill="var(--navy)" opacity=".5"/>
           <circle cx="200" cy="390" r="12" fill="var(--navy)" opacity=".35"/>
 
           <!-- concept labels, rooted in the CBSE Grade-6 "Fractions" knowledge graph -->
-          <g font-family="var(--mono)">
+          <g font-family="var(--sans)">
             <text x="210" y="37"  text-anchor="middle" font-size="10"   font-weight="600" fill="var(--ink)">Fractions</text>
             <text x="92"  y="174" text-anchor="end"    font-size="10"   fill="var(--ink)">Unit fraction</text>
             <text x="328" y="174" text-anchor="start"  font-size="10"   fill="var(--ink)">Equal share</text>
@@ -930,7 +927,7 @@
             <!-- the missing prerequisite -->
             <text x="224" y="295" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--amber)">Equivalent</text>
             <text x="224" y="307" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--amber)">fractions</text>
-            <text x="224" y="319" text-anchor="start" font-size="7"    letter-spacing="1.5" fill="var(--amber)">MISSING</text>
+            <text x="224" y="319" text-anchor="start" font-size="7" fill="var(--amber)">Missing</text>
           </g>
         </svg>
       </div>
@@ -982,22 +979,22 @@
     </div>
     <div class="steps" data-r style="--d:2; margin-top: clamp(2rem,4vh,3.2rem); max-width:1180px;">
       <div class="step">
-        <div class="sk"><b>1</b> DIAGNOSE</div>
+        <div class="sk"><b>1</b> Diagnose</div>
         <div class="st">Find the exact gap</div>
         <div class="sb">A short adaptive check walks back through the prerequisites to the one concept that's missing.</div>
       </div>
       <div class="step">
-        <div class="sk"><b>2</b> TEACH</div>
+        <div class="sk"><b>2</b> Teach</div>
         <div class="st">A lesson for that gap</div>
         <div class="sb">A narrated lesson is written for that concept, one-on-one. Built for the gap, not picked off a shelf.</div>
       </div>
       <div class="step">
-        <div class="sk"><b>3</b> RE-CHECK</div>
+        <div class="sk"><b>3</b> Re-check</div>
         <div class="st">Prove it landed</div>
         <div class="sb">Fresh questions, never the ones they just saw, confirm the student understands it now.</div>
       </div>
       <div class="step">
-        <div class="sk"><b>4</b> ADVANCE</div>
+        <div class="sk"><b>4</b> Advance</div>
         <div class="st">Move on, or teach again</div>
         <div class="sb">Mastered, they move on. Not yet, and a second, different lesson is built from what they missed.</div>
       </div>
@@ -1028,14 +1025,14 @@
               </div>
               <!-- slide text, on the right -->
               <div style="text-align:right;">
-                <div style="font-family:var(--mono); font-size:.54rem; letter-spacing:.13em; text-transform:uppercase; color:var(--teal-br); margin-bottom:.3rem;">Lesson · Fractions</div>
+                <div style="font-family:var(--sans); font-size:.8rem; letter-spacing: .01em; color:var(--teal-br); margin-bottom:.3rem;">Lesson · Fractions</div>
                 <div style="font-family:var(--serif); font-size:.92rem; color:rgba(246,237,226,.82); line-height:1.25;">Re-slice to 12ths<br>now they line up.</div>
               </div>
             </div>
             <!-- slice-size viz with the LCM (12) grid overlaid as a dashed separator -->
             <div style="margin-top:.85rem; display:flex; flex-direction:column; gap:.4rem;">
               <div style="display:flex; align-items:center; gap:.55rem;">
-                <span style="font-family:var(--mono); font-size:.66rem; color:rgba(246,237,226,.55); width:1.5rem;">1/4</span>
+                <span style="font-family:var(--sans); font-size:.76rem; color:rgba(246,237,226,.55); width:1.5rem;">1/4</span>
                 <div style="position:relative; flex:1;">
                   <div style="display:flex; gap:2px;">
                     <span class="slice-on" style="flex:1; height:16px; border-radius:3px; background:var(--sky);"></span>
@@ -1047,7 +1044,7 @@
                 </div>
               </div>
               <div style="display:flex; align-items:center; gap:.55rem;">
-                <span style="font-family:var(--mono); font-size:.66rem; color:rgba(246,237,226,.55); width:1.5rem;">1/6</span>
+                <span style="font-family:var(--sans); font-size:.76rem; color:rgba(246,237,226,.55); width:1.5rem;">1/6</span>
                 <div style="position:relative; flex:1;">
                   <div style="display:flex; gap:2px;">
                     <span class="slice-on" style="flex:1; height:16px; border-radius:3px; background:var(--teal-br); animation-delay:.7s;"></span>
@@ -1063,7 +1060,7 @@
               <!-- legend: what the new (dashed) separator means -->
               <div style="display:flex; align-items:center; gap:.4rem; padding-left:2.05rem; margin-top:.05rem;">
                 <span style="display:inline-block; width:16px; border-top:1.5px dashed var(--amber);"></span>
-                <span style="font-family:var(--mono); font-size:.58rem; letter-spacing:.04em; color:var(--amber);">split into the LCM, 12 parts that line up</span>
+                <span style="font-family:var(--sans); font-size:.67rem; letter-spacing: .01em; color:var(--amber);">split into the LCM, 12 parts that line up</span>
               </div>
             </div>
           </div>
@@ -1083,8 +1080,8 @@
             <i style="animation-delay:-.65s"></i><i style="animation-delay:-.05s"></i><i style="animation-delay:-.85s"></i>
           </div>
 
-          <div style="display:flex; justify-content:space-between; font-family:var(--mono); font-size:.72rem; color:rgba(246,237,226,.55); letter-spacing:.06em; margin-top:1rem;">
-            <span>● NARRATING</span><span>SUBTITLES ON</span><span>01:12 / 04:30</span>
+          <div style="display:flex; justify-content:space-between; font-family:var(--sans); font-size:.83rem; color:rgba(246,237,226,.55); letter-spacing: .01em; margin-top:1rem;">
+            <span>● Narrating</span><span>Subtitles on</span><span>01:12 / 04:30</span>
           </div>
         </div>
       </div>
@@ -1130,24 +1127,24 @@
           <!-- score summary: the student answers a set, no back-and-forth chat -->
           <div style="display:flex; align-items:baseline; justify-content:space-between; margin-bottom:.7rem;">
             <div style="font-family:var(--serif); font-size:1.5rem; font-weight:600; line-height:1;">7<span style="opacity:.4; font-size:1rem; font-weight:500;"> / 10 correct</span></div>
-            <span style="font-family:var(--mono); font-size:.66rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted);">Fractions · 10 questions</span>
+            <span style="font-family:var(--sans); font-size:.96rem; letter-spacing: .01em; color:var(--muted);">Fractions · 10 questions</span>
           </div>
 
           <!-- per-question results: the misses cluster into one concept -->
           <div style="display:flex; flex-direction:column; gap:.34rem;">
             <div class="bar-row" style="margin:0;"><span class="bar-name" style="width:auto; flex:1; opacity:.55;">Reduce 6/8 to lowest terms</span><span class="bar-val" style="color:var(--teal);">✓</span></div>
             <div class="bar-row" style="margin:0;"><span class="bar-name" style="width:auto; flex:1; opacity:.55;">Compare 2/3 and 3/5</span><span class="bar-val" style="color:var(--teal);">✓</span></div>
-            <div class="bar-row" style="background:rgba(201,119,47,.12); border-radius:9px; padding:.3rem .5rem; margin:0 -.5rem;"><span class="bar-name" style="width:auto; flex:1; color:var(--ink); font-weight:600;">3/4 + 1/6 <span style="font-family:var(--mono); font-size:.58rem; color:var(--amber); letter-spacing:.04em;">COMMON DENOM.</span></span><span class="bar-val" style="color:var(--amber); font-weight:700;">✗</span></div>
-            <div class="bar-row" style="background:rgba(201,119,47,.12); border-radius:9px; padding:.3rem .5rem; margin:0 -.5rem;"><span class="bar-name" style="width:auto; flex:1; color:var(--ink); font-weight:600;">5/6 − 1/3 <span style="font-family:var(--mono); font-size:.58rem; color:var(--amber); letter-spacing:.04em;">COMMON DENOM.</span></span><span class="bar-val" style="color:var(--amber); font-weight:700;">✗</span></div>
-            <div class="bar-row" style="background:rgba(201,119,47,.12); border-radius:9px; padding:.3rem .5rem; margin:0 -.5rem;"><span class="bar-name" style="width:auto; flex:1; color:var(--ink); font-weight:600;">Write 1/4 as ?/12 <span style="font-family:var(--mono); font-size:.58rem; color:var(--amber); letter-spacing:.04em;">EQUIVALENT</span></span><span class="bar-val" style="color:var(--amber); font-weight:700;">✗</span></div>
+            <div class="bar-row" style="background:rgba(201,119,47,.12); border-radius:9px; padding:.3rem .5rem; margin:0 -.5rem;"><span class="bar-name" style="width:auto; flex:1; color:var(--ink); font-weight:600;">3/4 + 1/6 <span style="font-family:var(--sans); font-size:.67rem; color:var(--amber); letter-spacing: .01em;">Common denom.</span></span><span class="bar-val" style="color:var(--amber); font-weight:700;">✗</span></div>
+            <div class="bar-row" style="background:rgba(201,119,47,.12); border-radius:9px; padding:.3rem .5rem; margin:0 -.5rem;"><span class="bar-name" style="width:auto; flex:1; color:var(--ink); font-weight:600;">5/6 − 1/3 <span style="font-family:var(--sans); font-size:.67rem; color:var(--amber); letter-spacing: .01em;">Common denom.</span></span><span class="bar-val" style="color:var(--amber); font-weight:700;">✗</span></div>
+            <div class="bar-row" style="background:rgba(201,119,47,.12); border-radius:9px; padding:.3rem .5rem; margin:0 -.5rem;"><span class="bar-name" style="width:auto; flex:1; color:var(--ink); font-weight:600;">Write 1/4 as ?/12 <span style="font-family:var(--sans); font-size:.67rem; color:var(--amber); letter-spacing: .01em;">Equivalent</span></span><span class="bar-val" style="color:var(--amber); font-weight:700;">✗</span></div>
           </div>
 
           <!-- BEHIND THE SCENES: the silent diagnosis the student never sees -->
           <div style="margin-top:clamp(1.2rem,1.8vw,1.7rem); background:var(--navy); border-radius:11px; padding:.6rem .75rem;">
-            <div style="font-family:var(--mono); font-size:.55rem; letter-spacing:.13em; text-transform:uppercase; color:var(--teal-br); margin-bottom:.4rem;">
+            <div style="font-family:var(--sans); font-size:.8rem; letter-spacing: .01em; color:var(--teal-br); margin-bottom:.4rem;">
               Behind the scenes · not shown to student
             </div>
-            <div style="font-family:var(--mono); font-size:.7rem; color:var(--amber); letter-spacing:.03em; line-height:1.7;">
+            <div style="font-family:var(--sans); font-size:.8rem; color:var(--amber); letter-spacing: .01em; line-height:1.7;">
               ⚑ Gaps identified: common denominator (LCM), equivalent fractions<br>
               <span style="color:var(--teal-br);">→ next lesson customized to these gaps</span>
             </div>
@@ -1191,49 +1188,49 @@
             <circle class="ring" cx="210" cy="60" r="18" fill="none" stroke="var(--amber)" stroke-width="2"/>
             <circle class="dot" cx="210" cy="60" r="11"/>
             <path class="chk" d="M205,60.5 L208.5,64 L215,56" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <text class="lbl" x="210" y="37" text-anchor="middle" font-family="var(--mono)" font-size="10">Fractions</text>
+            <text class="lbl" x="210" y="37" text-anchor="middle" font-family="var(--sans)" font-size="11.5">Fractions</text>
           </g>
           <g class="jn" data-n="unit">
             <circle class="ring" cx="110" cy="170" r="18" fill="none" stroke="var(--amber)" stroke-width="2"/>
             <circle class="dot" cx="110" cy="170" r="11"/>
             <path class="chk" d="M105,170.5 L108.5,174 L115,166" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <text class="lbl" x="92" y="174" text-anchor="end" font-family="var(--mono)" font-size="10">Unit fraction</text>
+            <text class="lbl" x="92" y="174" text-anchor="end" font-family="var(--sans)" font-size="11.5">Unit fraction</text>
           </g>
           <g class="jn" data-n="equal">
             <circle class="ring" cx="310" cy="170" r="18" fill="none" stroke="var(--amber)" stroke-width="2"/>
             <circle class="dot" cx="310" cy="170" r="11"/>
             <path class="chk" d="M305,170.5 L308.5,174 L315,166" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <text class="lbl" x="328" y="174" text-anchor="start" font-family="var(--mono)" font-size="10">Equal share</text>
+            <text class="lbl" x="328" y="174" text-anchor="start" font-family="var(--sans)" font-size="11.5">Equal share</text>
           </g>
           <g class="jn" data-n="equiv">
             <circle class="ring" cx="200" cy="300" r="18" fill="none" stroke="var(--amber)" stroke-width="2"/>
             <circle class="dot" cx="200" cy="300" r="11"/>
             <path class="chk" d="M195,300.5 L198.5,304 L205,296" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <text class="lbl" x="222" y="304" text-anchor="start" font-family="var(--mono)" font-size="10">Equivalent fractions</text>
+            <text class="lbl" x="222" y="304" text-anchor="start" font-family="var(--sans)" font-size="11.5">Equivalent fractions</text>
           </g>
           <g class="jn" data-n="compare">
             <circle class="ring" cx="70" cy="320" r="17" fill="none" stroke="var(--amber)" stroke-width="2"/>
             <circle class="dot" cx="70" cy="320" r="10"/>
             <path class="chk" d="M65,320.5 L68.5,324 L75,316" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <text class="lbl" x="70" y="345" text-anchor="middle" font-family="var(--mono)" font-size="9.5">Compare</text>
+            <text class="lbl" x="70" y="345" text-anchor="middle" font-family="var(--sans)" font-size="10.9">Compare</text>
           </g>
           <g class="jn" data-n="lowest">
             <circle class="ring" cx="350" cy="320" r="17" fill="none" stroke="var(--amber)" stroke-width="2"/>
             <circle class="dot" cx="350" cy="320" r="10"/>
             <path class="chk" d="M345,320.5 L348.5,324 L355,316" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <text class="lbl" x="350" y="345" text-anchor="middle" font-family="var(--mono)" font-size="9.5">Lowest terms</text>
+            <text class="lbl" x="350" y="345" text-anchor="middle" font-family="var(--sans)" font-size="10.9">Lowest terms</text>
           </g>
           <g class="jn" data-n="add">
             <circle class="ring" cx="200" cy="390" r="18" fill="none" stroke="var(--amber)" stroke-width="2"/>
             <circle class="dot" cx="200" cy="390" r="11"/>
             <path class="chk" d="M195,390.5 L198.5,394 L205,386" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <text class="lbl" x="200" y="414" text-anchor="middle" font-family="var(--mono)" font-size="10.5" font-weight="600">Add fractions</text>
+            <text class="lbl" x="200" y="414" text-anchor="middle" font-family="var(--sans)" font-size="12.1" font-weight="600">Add fractions</text>
           </g>
         </svg>
 
         <div style="margin-top:.6rem; text-align:center;">
           <div id="journeyWho" style="font-family:var(--serif); font-size:clamp(1.1rem,1.7vw,1.4rem); font-weight:600; color:var(--ink); min-height:1.3em;">Walking the graph…</div>
-          <div style="margin-top:.55rem; display:flex; gap:1.1rem; justify-content:center; font-family:var(--mono); font-size:.6rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted);">
+          <div style="margin-top:.55rem; display:flex; gap:1.1rem; justify-content:center; font-family:var(--sans); font-size:.87rem; letter-spacing: .01em; color:var(--muted);">
             <span><span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--teal); margin-right:.35rem; vertical-align:middle;"></span>mastered</span>
             <span><span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--amber); margin-right:.35rem; vertical-align:middle;"></span>taught</span>
           </div>
@@ -1313,7 +1310,7 @@
 <div class="bar-row hcf"><span class="bar-name">p × q</span><div class="bar-track"><div class="bar-fill" style="width:31%"></div></div><span class="bar-val">5 of 16</span></div>
 <div class="bar-row hcf"><span class="bar-name">p</span><div class="bar-track"><div class="bar-fill" style="width:19%"></div></div><span class="bar-val">3 of 16</span></div>
 <div class="bar-row hcf ok"><span class="bar-name">q ✓</span><div class="bar-track"><div class="bar-fill" style="width:6%"></div></div><span class="bar-val">1 of 16</span></div>
-          <div style="margin-top:1rem; font-family:var(--mono); font-size:.62rem; letter-spacing:.04em; color:var(--muted);">
+          <div style="margin-top:1rem; font-family:var(--sans); font-size:.71rem; letter-spacing: .01em; color:var(--muted);">
             Real responses · Grade 10 group of 90 students · June–July 2026
           </div>
         </div>
@@ -1386,7 +1383,7 @@
         <div class="card" data-r style="--d:3;">
           <div class="mock-head" style="margin-bottom:.55rem;">
             <span class="mock-title">Class 6-A · mastery by concept</span>
-            <div style="display:flex; gap:.7rem; font-family:var(--mono); font-size:.56rem; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);">
+            <div style="display:flex; gap:.7rem; font-family:var(--sans); font-size:.81rem; letter-spacing: .01em; color:var(--muted);">
               <span><span class="heat-chip" style="background:var(--amber)"></span>weak</span>
               <span><span class="heat-chip" style="background:#eab308"></span>ok</span>
               <span><span class="heat-chip" style="background:var(--teal)"></span>strong</span>
@@ -1447,7 +1444,7 @@
             <div class="heat-c"><div class="hb" style="width:56%; background:#eab308"></div></div>
           </div>
           <div class="rule" style="margin:.4rem 0 .7rem;"></div>
-          <div style="font-family:var(--mono); font-size:.72rem; color:var(--muted); letter-spacing:.03em; line-height:1.7;">
+          <div style="font-family:var(--sans); font-size:.83rem; color:var(--muted); letter-spacing: .01em; line-height:1.7;">
             ⚑ Weakest concept, <b style="color:var(--amber);">common denominators</b>: the whole class is stuck.<br>
             ⚑ Student to watch, <b style="color:var(--amber);">Kabir</b>: slipping across the board.
           </div>
@@ -1464,27 +1461,27 @@
     </div>
     <div class="cards five" data-r style="--d:2; margin-top: clamp(1.8rem,3.5vh,2.6rem); max-width: 1180px;">
       <div class="card">
-        <span class="cn">MANAGEMENT</span>
+        <span class="cn">Management</span>
         <div class="ct">Pay for learning, not logins</div>
         <div class="cb">Lift the middle of the class and the results follow. Free to start, then a founding price. Results measured on your own tests.</div>
       </div>
       <div class="card">
-        <span class="cn">PRINCIPAL</span>
+        <span class="cn">Principal</span>
         <div class="ct">Ready for the new paper</div>
         <div class="cb">Half the board paper tests understanding. Weak foundations fixed in Class 9, not discovered in Class 10.</div>
       </div>
       <div class="card">
-        <span class="cn">TEACHERS</span>
+        <span class="cn">Teachers</span>
         <div class="ct">Their teaching, times thirty</div>
         <div class="cb">They teach the lesson. WizzBox handles "I still don't get it", and marks the homework.</div>
       </div>
       <div class="card">
-        <span class="cn">PARENTS</span>
+        <span class="cn">Parents</span>
         <div class="ct">A tutor, inside school</div>
         <div class="cb">The one-on-one help they pay tuition for, plus a straight answer on what their child is working on.</div>
       </div>
       <div class="card">
-        <span class="cn">STUDENTS</span>
+        <span class="cn">Students</span>
         <div class="ct">It never tires of explaining</div>
         <div class="cb">Got it wrong? It teaches you why, at your pace, as many times as it takes.</div>
       </div>
@@ -1503,7 +1500,7 @@
     <div class="fit-opts" data-r style="--d:3;">
       <div class="card">
         <div class="fit-top">
-          <span class="cn">IN SCHOOL</span>
+          <span class="cn">In school</span>
           <span class="fit-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20.5h18M4.5 9.5L12 4.5l7.5 5M5.5 9.5h13M7.5 12.5v5M12 12.5v5M16.5 12.5v5"/></svg></span>
         </div>
         <div class="ct">Your study period</div>
@@ -1513,7 +1510,7 @@
       <div class="fit-or">or</div>
       <div class="card">
         <div class="fit-top">
-          <span class="cn">AT HOME</span>
+          <span class="cn">At home</span>
           <span class="fit-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11L12 4l8.5 7M5.5 9.5v10.5h13V9.5M10 20v-5.5h4V20"/></svg></span>
         </div>
         <div class="ct">Their homework</div>
@@ -1588,7 +1585,7 @@
     </div>
     <div class="cards two" data-r style="--d:2; margin-top: clamp(1.4rem,3vh,2.2rem); max-width: 1180px;">
       <div class="card price">
-        <span class="cn">THE PILOT · 8 WEEKS</span>
+        <span class="cn">The pilot · 8 weeks</span>
         <div class="ct">Founding pilot</div>
         <div class="pa">Free<small>when students use it</small></div>
         <ul>
@@ -1597,7 +1594,7 @@
         </ul>
       </div>
       <div class="card price featured">
-        <span class="cn">YEAR ONE · FIRST ADOPTING PARTNERS</span>
+        <span class="cn">Year one · First adopting partners</span>
         <div class="ct">Annual plan</div>
         <div class="pa"><s style="font-size:.55em; color:var(--muted); text-decoration-thickness:2px; margin-right:.35rem;">₹10,000</s>₹3,000<small>per student, per subject, per year</small></div>
         <ul>
@@ -1803,7 +1800,7 @@
     const setWho = (name, desc, color) => {
       if (!who) return;
       who.innerHTML = '<span style="color:' + color + ';">' + name + '</span>'
-        + '<span style="font-family:var(--mono); font-weight:500; font-size:.6rem; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); margin-left:.6rem; vertical-align:middle;">' + desc + '</span>';
+        + '<span style="font-family:var(--sans); font-weight:500; font-size:.87rem; letter-spacing: .01em; color:var(--muted); margin-left:.6rem; vertical-align:middle;">' + desc + '</span>';
     };
 
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

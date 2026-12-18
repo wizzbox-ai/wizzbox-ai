@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WizzBox Blog</title>
+    <meta name="description" content="Notes from the WizzBox team: how students learn, and how we build a tutor that teaches like a good teacher." />
+    <meta property="og:title" content="WizzBox Blog" />
+    <meta property="og:description" content="How students learn, and how we build for it." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,340;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/blog/assets/blog.css" />
+    <script src="/blog/assets/blog.js" defer></script>
+    <script src="/blog/assets/brain-art.js" defer></script>
+  </head>
+
+  <body>
+    <div class="wrap">
+      <header class="site-header">
+        <a class="wordmark" href="/">WizzBox</a>
+        <nav class="hdr-links">
+          <a class="pill link" href="/blog/" aria-current="page">Blog</a>
+          <span class="pill">Private pilot</span>
+        </nav>
+      </header>
+
+      <main>
+
+        <!-- Newest post: text left, art right. When a new post goes up it takes this slot,
+             and this one stays in the table below. -->
+        <a class="lead-post" href="/blog/pi-not-just-ai/">
+          <div class="lp-text">
+            <div class="meta-row"><span class="tag">Pedagogy</span><span>Dec 2026</span><span>6 min read</span></div>
+            <h2 class="lp-title">PI, not just AI</h2>
+            <p class="lp-dek">Most AI in education knows the subject. We are building a system that also knows the student. We call it Pedagogical Intelligence.</p>
+            <span class="lp-read">Read the post <span class="arr" aria-hidden="true">→</span></span>
+          </div>
+          <div class="lp-art"><div class="brain-art" aria-hidden="true"></div></div>
+        </a>
+
+        <section class="all-posts" aria-label="All posts">
+          <div class="all-head"><h2>All posts</h2><span class="count">1 post</span></div>
+          <div class="posts">
+            <div class="ph"><span>Title</span><span>About</span><span>Topic</span><span>Date</span><span></span></div>
+            <!-- One <a> per post, newest first. Copy this row for a new post. -->
+            <a href="/blog/pi-not-just-ai/"><span class="t">PI, not just AI</span><span class="d">Most AI in education knows the subject. We are building a system that also knows the student.</span><span class="c">Pedagogy</span><span class="dt">Dec 2026</span><span class="go" aria-hidden="true">→</span></a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <section class="band">
+      <div class="wrap">
+        <footer>
+          <span>© <span id="y"></span> WizzBox</span>
+          <span><a class="subtle-link" href="/blog/">Blog</a> &nbsp;·&nbsp; Questions? <a class="subtle-link" href="mailto:dev@wizzbox.ai">dev@wizzbox.ai</a></span>
+        </footer>
+      </div>
+    </section>
+  </body>
+</html>

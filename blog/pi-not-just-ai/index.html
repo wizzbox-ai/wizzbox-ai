@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PI, not just AI · WizzBox Blog</title>
+    <meta name="description" content="Most AI in education knows the subject. WizzBox is building a system that also knows the student: Pedagogical Intelligence." />
+    <meta property="og:title" content="PI, not just AI" />
+    <meta property="og:description" content="AI knows the subject. PI knows the student. How WizzBox builds pedagogical intelligence around the model." />
+    <meta property="og:type" content="article" />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,340;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/blog/assets/blog.css" />
+    <script src="/blog/assets/blog.js" defer></script>
+    <script src="/blog/assets/brain-art.js" defer></script>
+  </head>
+
+  <body>
+    <!-- ===== hero: full screen, the post's art behind the title ===== -->
+    <section class="post-hero">
+      <div class="brain-art art" aria-hidden="true"></div>
+      <div class="wrap">
+        <header class="site-header">
+          <a class="wordmark" href="/">WizzBox</a>
+          <nav class="hdr-links">
+            <a class="pill link" href="/blog/" aria-current="page">Blog</a>
+            <span class="pill">Private pilot</span>
+          </nav>
+        </header>
+      </div>
+      <div class="hero-body wrap">
+        <div class="kicker center">Engineering · Pedagogy</div>
+        <h1>PI, not just <span class="accent">AI.</span></h1>
+        <p class="dek">Most AI in education knows the subject. We are building a system that also knows the student. We call it Pedagogical Intelligence.</p>
+        <div class="byline"><span><b>WizzBox</b> team</span><span>December 2026</span><span>6 min read</span></div>
+        <a class="start" href="#intro">Start reading <span class="arr" aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <!-- ===== body: contents list | reading column + margin notes ===== -->
+    <div class="wrap post-layout">
+      <nav class="toc" aria-label="Contents"><div class="toc-title">Contents</div><ol></ol></nav>
+
+      <article class="post">
+        <p class="lede" id="intro" data-toc="Introduction">Most of what gets called "AI in education" is the same thing: a very knowledgeable model that answers questions. That is useful, but it is not teaching. Knowing a subject and being able to teach it are two different abilities. At WizzBox we are building the second one. We call it <strong>PI: Pedagogical Intelligence.</strong></p>
+
+        <h2 id="knowing">Knowing is not teaching.</h2>
+        <aside class="note"><span class="lab">Curse of knowledge</span><p>Once you know something well, it is hard to imagine not knowing it. Experts skip the steps a beginner still needs.</p></aside>
+        <p>Researchers have known this about people for a long time. Experts often give mediocre advice to beginners. They do the task so automatically that they can no longer break it into steps. This is called the <strong>curse of knowledge</strong>.</p>
+        <p>Large language models have the same problem, only bigger. A model knows nearly every fact in a textbook, but it has no idea what <em>this</em> student already understands. Ask it to "explain photosynthesis" and you get a fluent, correct answer aimed at nobody in particular. That is domain intelligence. Pedagogical intelligence asks a different question: <em>what is going on in this learner's head, and what do they need next?</em></p>
+        <p>Good teachers do four things well. Each one is a design principle in WizzBox.</p>
+
+        <h2 id="theory-of-mind" data-toc="Theory of mind">Theory of mind: modelling the learner's head.</h2>
+        <aside class="note"><span class="lab">Knowledge graph</span><p>A map of a chapter. Each concept is a point, and the links show which ideas a student needs first.</p></aside>
+        <p>Great teachers keep a picture of what the student knows and why the student is confused. They don't just notice that an answer is wrong. They find the exact gap that produced it.</p>
+        <div class="how wide">
+          <div class="how-head">How WizzBox does it</div>
+          <ul>
+            <li><span class="si">01</span><span class="k">A knowledge graph</span>Every chapter is turned into a graph of concepts and sub-concepts, with links that say which ideas build on which.</li>
+            <li><span class="si">02</span><span class="k">An adaptive assessment</span>It asks one question per sub-concept and moves through the graph based on each answer. It skips what the student clearly knows and goes deeper where they struggle.</li>
+            <li><span class="si">03</span><span class="k">A map, not a score</span>The result is a map of what this student knows. Every lesson, practice set and tutor session afterwards starts from that map.</li>
+          </ul>
+        </div>
+
+        <h2 id="steps" data-toc="Breaking expertise into steps">Breaking expertise into steps.</h2>
+        <p>Turning tacit expert knowledge into a clear sequence of steps takes real analytical work. Doing it for one student is tutoring. Doing it well for every concept in a K-12 curriculum is an engineering problem.</p>
+        <div class="how wide">
+          <div class="how-head">How WizzBox does it</div>
+          <ul>
+            <li><span class="si">01</span><span class="k">Cinematic lessons</span>Animated, narrated slides built as a story for each concept. They are not a wall of text.</li>
+            <li><span class="si">02</span><span class="k">Steps, with questions</span>Solutions are split into the steps a student must take. The visuals can stop at a step to ask the student a question, and the narration waits for the answer.</li>
+            <li><span class="si">03</span><span class="k">Automated checks</span>Before a student sees a lesson, checks confirm the maths renders, the diagrams are correct and the narration matches the slide. A skipped step counts as a defect.</li>
+          </ul>
+        </div>
+
+        <h2 id="adapting" data-toc="Adapting in real time">Adapting in real time.</h2>
+        <aside class="note"><span class="lab">Teacher and student in sync</span><p>Studies that record teacher and student brain activity at the same time report closer alignment when learning goes well.</p></aside>
+        <p>A strong teacher watches the student and changes the pace, the example or the difficulty as they go. Studies have reported that student and teacher brain activity tends to synchronise when learning goes well. Teaching is a feedback loop, not a broadcast.</p>
+        <div class="how wide">
+          <div class="how-head">How WizzBox does it</div>
+          <ul>
+            <li><span class="si">01</span><span class="k">Gap-driven lessons</span>Lessons target the gaps the assessment found. The player picks which slides to play from what the student has already shown they know.</li>
+            <li><span class="si">02</span><span class="k">Wizzy, the live tutor</span>A talking tutor who works through problems with the student, listens, and responds to where the student actually is.</li>
+            <li><span class="si">03</span><span class="k">Honest signals</span>A student can say "I don't know" instead of guessing. A wrong answer brings the idea back in a new form later.</li>
+            <li><span class="si">04</span><span class="k">Teachers in the loop</span>Teachers assign homework and tests. Mistakes feed review lessons and reports for teachers and parents.</li>
+          </ul>
+        </div>
+
+        <h2 id="intelligence" data-toc="Its own kind of intelligence">Pedagogy is its own kind of intelligence.</h2>
+        <aside class="note"><span class="lab">Howard Gardner</span><p>Harvard psychologist. His 1983 book <em>Frames of Mind</em> proposed the theory of multiple intelligences.</p></aside>
+        <p>Howard Gardner, known for the theory of multiple intelligences, has suggested pedagogical intelligence as a candidate human intelligence. He points out that even young children explain things differently to a toddler than to an adult. It is a distinct skill, not a side effect of being smart.</p>
+        <p>We treat it the same way in our engineering. The language model supplies domain intelligence. The pedagogical intelligence lives in the system around the model.</p>
+        <div class="split wide">
+          <div class="ai">
+            <span class="lab">AI · the model</span>
+            <h3>Knows the subject</h3>
+            <ul><li>Facts and definitions</li><li>Worked solutions</li><li>Fluent explanation</li></ul>
+          </div>
+          <div class="pi">
+            <span class="lab">PI · the system around it</span>
+            <h3>Knows <span class="accent">the student</span></h3>
+            <ul><li>A knowledge graph that defines understanding</li><li>An assessment that finds the gaps</li><li>A lesson structure that orders the ideas</li><li>Checks that catch skipped steps</li><li>Feedback loops that adapt to each student</li></ul>
+          </div>
+        </div>
+        <div class="pull wide"><p>AI knows the subject.<br /><span class="accent">PI knows the student.</span></p></div>
+
+        <h2 id="why" data-toc="Why this matters">Why this matters.</h2>
+        <p>Anyone can put a chatbot next to a textbook. Very few products know that a Grade 9 student is stuck on linear equations because of a gap in negative numbers from Grade 7, and then teach that gap first, step by step, at the student's own pace.</p>
+        <p class="closing">That is what we are building at WizzBox: pedagogical intelligence, not just artificial intelligence.</p>
+      </article>
+    </div>
+
+    <!-- ===== closing band ===== -->
+    <section class="band">
+      <div class="wrap">
+        <div class="cta">
+          <div>
+            <div class="kicker">Private pilot</div>
+            <h2>See PI <span class="accent">teach your students.</span></h2>
+          </div>
+          <div class="actions">
+            <a class="btn" href="mailto:dev@wizzbox.ai?subject=Waitlist%20Request%20-%20WizzBox&body=Hi%20WizzBox%20team%2C%0A%0AI'd%20like%20to%20join%20the%20waitlist.%0A%0AName%3A%20%0ARole%20(student%2Fteacher%2Fschool%2Fparent)%3A%20%0ACurriculum%3A%20CBSE%2FICSE%2FIB%2FState%0ARegion%3A%20%0AUse%20case%3A%20%0A%0AThank%20you!">Join the waitlist <span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn ghost" href="/blog/">More posts <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <footer>
+          <span>© <span id="y"></span> WizzBox</span>
+          <span><a class="subtle-link" href="/blog/">Blog</a> &nbsp;·&nbsp; Questions? <a class="subtle-link" href="mailto:dev@wizzbox.ai">dev@wizzbox.ai</a></span>
+        </footer>
+      </div>
+    </section>
+  </body>
+</html>
